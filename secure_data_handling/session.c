@@ -1,0 +1,2 @@
+session_create
+session_destroy
