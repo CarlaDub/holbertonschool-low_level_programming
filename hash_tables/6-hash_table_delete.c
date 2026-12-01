@@ -1,32 +1,33 @@
-#include <stddef.h>
-#include <stdio.h>
+#include <stdlib.h>
 #include "hash_tables.h"
 
 /**
- * hash_table_delete - prints a hash table delete
- * @ht: pointer to the hash table
- *
- * Return: void
+ * hash_table_delete - Deletes a hash table
+ * @ht: Pointer to the hash table
  */
 void hash_table_delete(hash_table_t *ht)
 {
 	unsigned long int i;
 	hash_node_t *node;
-	char *sep = "";
+	hash_node_t *next;
 
 	if (ht == NULL)
 		return;
 
-	printf("{");
 	for (i = 0; i < ht->size; i++)
 	{
 		node = ht->array[i];
+
 		while (node != NULL)
 		{
-			printf("%s'%s': '%s'", sep, node->key, node->value);
-			sep = ", ";
-			node = node->next;
+			next = node->next;
+			free(node->key);
+			free(node->value);
+			free(node);
+			node = next;
 		}
 	}
-	printf("}\n");
+
+	free(ht->array);
+	free(ht);
 }
