@@ -101,6 +101,14 @@ valgrind --leak-check=full ./program
 - Technical documentation
 - Version control
 
+
+## Related Projects
+
+| Project | Description | Repository |
+| --- | --- | --- |
+| Printf | Custom implementation of the C printf function | [View project](https://github.com/CarlaDub/holbertonschool-printf) |
+| Binary Trees | Binary tree operations and data structures | [View project](https://github.com/CarlaDub/holbertonschool-binary_trees) |
+
 ## Author
 
 **Carla Dubreuil**
