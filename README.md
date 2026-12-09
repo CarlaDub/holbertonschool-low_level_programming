@@ -108,6 +108,8 @@ valgrind --leak-check=full ./program
 | --- | --- | --- |
 | Printf | Custom implementation of the C printf function | [View project](https://github.com/CarlaDub/holbertonschool-printf) |
 | Binary Trees | Binary tree operations and data structures | [View project](https://github.com/CarlaDub/holbertonschool-binary_trees) |
+| Sorting Algorithms & Big O | Sorting algorithms, time complexity and Big O notation | [View project](https://github.com/CarlaDub/holbertonschool-sorting_algorithms) |
+
 
 ## Author
 
